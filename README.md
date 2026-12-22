@@ -1,6 +1,10 @@
 # boost-makefun-x-20261221-2000
 
-Four quote boosts for make.fun's newest posts on X, for bounty `boost-x-daily-20261221-2000`.
+[![make.fun](https://make.fun/badge/boost-x-daily-20261221-2000.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![rank](https://make.fun/badge/boost-x-daily-20261221-2000/0x36bit/boost-makefun-x-20261221-2000/rank.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+[![reward](https://make.fun/badge/boost-x-daily-20261221-2000/0x36bit/boost-makefun-x-20261221-2000/reward.svg)](https://make.fun/bounty/boost-x-daily-20261221-2000)
+
+Four quote boosts for [make.fun](https://make.fun/bounty/boost-x-daily-20261221-2000)'s newest posts on X, for bounty `boost-x-daily-20261221-2000`.
 
 - Account: [@0x36bit](https://x.com/0x36bit)
 - Play code: `makefun-hill-gull-basin`
